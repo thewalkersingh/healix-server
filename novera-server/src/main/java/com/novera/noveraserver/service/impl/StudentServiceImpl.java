@@ -61,7 +61,9 @@ public class StudentServiceImpl implements StudentService {
 	
 	/** Helper method to find a student by ID or throw a ResourceNotFoundException if not found. */
 	private Student findOrThrow(Long id) {
-		return repository.findById(id).orElseThrow(() -> new ResourceNotFoundException("Student", id));
+		return repository.findById(id)
+							  .orElseThrow(
+								  () -> new ResourceNotFoundException("Student not found with ID: ", id));
 	}
 	
 }

@@ -9,3 +9,9 @@ import org.springframework.stereotype.Repository;
 public interface StudentRepository extends JpaRepository<Student, Long>, JpaSpecificationExecutor<Student> {
 
 }
+/*
+JpaSpecificationExecutor<T> is a Spring Data JPA interface that lets repositories execute dynamic queries and bulk
+operations using the JPA Criteria API. Extending it alongside a repository interface (such as JpaRepository or
+CrudRepository) adds support for Specification predicates without writing manual query methods for every filter
+combination.
+ */
