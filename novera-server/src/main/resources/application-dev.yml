@@ -10,6 +10,12 @@ logging:
   level:
     com.novera: DEBUG
 
+app:
+  seed:
+    students: true
+    teachers: false
+    courses: false
+
 
 springdoc:
   # ==================== API DOCS ====================
