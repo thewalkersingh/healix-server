@@ -3,10 +3,10 @@ import {useForm} from 'react-hook-form';
 import {zodResolver} from '@hookform/resolvers/zod';
 import {z} from 'zod';
 import {api} from '../api/client';
-import {Button} from '../../@/components/ui/button.tsx';
-import {Input} from '../../@/components/ui/input.tsx';
-import {Label} from '../../@/components/ui/label.tsx';
-import {Card, CardContent, CardHeader, CardTitle} from '../../@/components/ui/card.tsx';
+import {Button} from '@/components/ui/button.tsx';
+import {Input} from '@/components/ui/input.tsx';
+import {Label} from '@/components/ui/label.tsx';
+import {Card, CardContent, CardHeader, CardTitle} from '@/components/ui/card.tsx';
 
 const studentSchema = z.object({
     firstName: z.string().min(1, 'Required').max(100),

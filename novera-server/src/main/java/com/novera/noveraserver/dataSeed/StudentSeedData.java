@@ -39,14 +39,13 @@ public class StudentSeedData implements CommandLineRunner {
 		System.out.print("Do you want to seed students? (yes/no): ");
 		Scanner scanner = new Scanner(System.in);
 		String response = scanner.nextLine();
-		
 		if (!("yes".equalsIgnoreCase(response.trim()) || "y".equalsIgnoreCase(response.trim()))) {
 			System.out.println("Data seeding cancelled.");
 			return;
 		}
 		System.out.print("How much fake data to insert (any number):  ");
 		int limit = scanner.nextInt();
-		
+		System.out.println("=================================================");
 		System.out.println("Creating fake students...");
 		
 		for (int i = 1; i <= limit; i++) {
