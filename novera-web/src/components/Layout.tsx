@@ -7,6 +7,7 @@ export function Layout() {
                 <div className="container mx-auto flex items-center gap-6">
                     <Link to="/" className="text-xl font-bold text-blue-700">Novera</Link>
                     <Link to="/students" className="text-gray-600 hover:text-blue-600 font-medium">Students</Link>
+                    <Link to="/student-list" className="text-gray-600 hover:text-blue-600 font-medium">Students List</Link>
                 </div>
             </nav>
             <main className="container mx-auto p-6 flex-1">

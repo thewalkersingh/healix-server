@@ -40,7 +40,6 @@ public class StudentRequest {
 	@Size(max = 20, message = "Grade must not exceed 20 characters")
 	private String grade;
 	
-	@NotNull
 	@NotBlank(message = "Admission date is required")
 	@Past(message = "Admission date must be in the past")
 	private LocalDate admissionDate;
