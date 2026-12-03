@@ -15,6 +15,9 @@ app:
     students: true
     teachers: false
     courses: false
+  jwt:
+    secret: "NoveraSuperSecretKeyForJWTGenerationMustBeAtLeast256BitsLong"
+    expiration: 86400000 # 24 hours in milliseconds
 
 
 springdoc:

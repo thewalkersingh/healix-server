@@ -1,8 +1,8 @@
 package com.novera.noveraserver.repository;
 
 import com.novera.noveraserver.common.enums.Gender;
-import com.novera.noveraserver.model.student.Student;
-import com.novera.noveraserver.model.student.StudentStatus;
+import com.novera.noveraserver.common.enums.StudentStatus;
+import com.novera.noveraserver.model.Student;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;

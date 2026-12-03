@@ -1,7 +1,7 @@
 package com.novera.noveraserver.controller;
 
-import com.novera.noveraserver.dto.StudentRequest;
-import com.novera.noveraserver.dto.StudentResponse;
+import com.novera.noveraserver.dto.student.StudentRequest;
+import com.novera.noveraserver.dto.student.StudentResponse;
 import com.novera.noveraserver.service.StudentService;
 import jakarta.validation.Valid;
 import org.springframework.data.domain.Page;

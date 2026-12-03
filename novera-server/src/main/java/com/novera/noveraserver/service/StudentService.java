@@ -1,7 +1,7 @@
 package com.novera.noveraserver.service;
 
-import com.novera.noveraserver.dto.StudentRequest;
-import com.novera.noveraserver.dto.StudentResponse;
+import com.novera.noveraserver.dto.student.StudentRequest;
+import com.novera.noveraserver.dto.student.StudentResponse;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 

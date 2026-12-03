@@ -1,10 +1,10 @@
 package com.novera.noveraserver.service.impl;
-import com.novera.noveraserver.dto.StudentRequest;
-import com.novera.noveraserver.dto.StudentResponse;
+import com.novera.noveraserver.common.enums.StudentStatus;
+import com.novera.noveraserver.dto.student.StudentRequest;
+import com.novera.noveraserver.dto.student.StudentResponse;
 import com.novera.noveraserver.exception.ResourceNotFoundException;
 import com.novera.noveraserver.mapper.StudentMapper;
-import com.novera.noveraserver.model.student.Student;
-import com.novera.noveraserver.model.student.StudentStatus;
+import com.novera.noveraserver.model.Student;
 import com.novera.noveraserver.repository.StudentRepository;
 import com.novera.noveraserver.service.StudentService;
 import lombok.extern.slf4j.Slf4j;
