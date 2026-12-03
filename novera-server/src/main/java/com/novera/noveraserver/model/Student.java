@@ -1,6 +1,7 @@
-package com.novera.noveraserver.model.student;
+package com.novera.noveraserver.model;
 
 import com.novera.noveraserver.common.enums.Gender;
+import com.novera.noveraserver.common.enums.StudentStatus;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;

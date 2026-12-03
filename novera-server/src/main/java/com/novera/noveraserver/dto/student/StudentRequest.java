@@ -1,7 +1,7 @@
-package com.novera.noveraserver.dto;
+package com.novera.noveraserver.dto.student;
 
 import com.novera.noveraserver.common.enums.Gender;
-import com.novera.noveraserver.model.student.StudentStatus;
+import com.novera.noveraserver.common.enums.StudentStatus;
 import jakarta.validation.constraints.*;
 import lombok.Getter;
 import lombok.Setter;

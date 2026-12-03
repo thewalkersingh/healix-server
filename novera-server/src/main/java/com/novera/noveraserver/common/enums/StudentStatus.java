@@ -1,4 +1,4 @@
-package com.novera.noveraserver.model.student;
+package com.novera.noveraserver.common.enums;
 
 public enum StudentStatus {
 	ACTIVE,

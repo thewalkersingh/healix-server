@@ -1,9 +1,9 @@
 package com.novera.noveraserver.mapper;
 
-import com.novera.noveraserver.dto.StudentRequest;
-import com.novera.noveraserver.dto.StudentResponse;
-import com.novera.noveraserver.model.student.Student;
-import com.novera.noveraserver.model.student.StudentStatus;
+import com.novera.noveraserver.common.enums.StudentStatus;
+import com.novera.noveraserver.dto.student.StudentRequest;
+import com.novera.noveraserver.dto.student.StudentResponse;
+import com.novera.noveraserver.model.Student;
 
 public final class StudentMapper {
 	
